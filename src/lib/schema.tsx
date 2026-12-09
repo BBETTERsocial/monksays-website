@@ -16,7 +16,7 @@ export function organizationSchema() {
     legalName: siteConfig.name,
     url: siteConfig.url,
     description: siteConfig.description,
-    logo: `${siteConfig.url}/favicon.svg`,
+    logo: `${siteConfig.url}/icon.jpg`,
     image: `${siteConfig.url}/images/hero.png`,
     address: {
       "@type": "PostalAddress",

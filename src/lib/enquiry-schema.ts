@@ -30,7 +30,7 @@ export const enquirySchema = z.object({
     error: "Please confirm you agree to be contacted.",
   }),
   /** Honeypot — bots fill this; humans leave it empty */
-  website: z.string().optional().default(""),
+  hp_field: z.string().optional().default(""),
 });
 
 export type EnquiryInput = z.infer<typeof enquirySchema>;

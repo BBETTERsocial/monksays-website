@@ -33,9 +33,6 @@ export const metadata: Metadata = {
     description: siteConfig.description,
     path: "/",
   }),
-  icons: {
-    icon: [{ url: "/favicon.svg", type: "image/svg+xml" }],
-  },
 };
 
 export const viewport: Viewport = {

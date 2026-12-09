@@ -15,7 +15,7 @@ const initial = {
   quantity: "",
   message: "",
   consent: false,
-  website: "",
+  hp_field: "",
 };
 
 export function EnquiryForm() {
@@ -125,14 +125,16 @@ export function EnquiryForm() {
         className="absolute -left-[9999px] h-0 w-0 overflow-hidden"
         aria-hidden
       >
-        <label htmlFor="website">Website</label>
+        <label htmlFor="hp_field">Leave this field empty</label>
         <input
-          id="website"
-          name="website"
+          id="hp_field"
+          name="hp_field"
           tabIndex={-1}
           autoComplete="off"
-          value={values.website}
-          onChange={(e) => update("website", e.target.value)}
+          data-lpignore="true"
+          data-1p-ignore="true"
+          value={values.hp_field}
+          onChange={(e) => update("hp_field", e.target.value)}
         />
       </div>
 
